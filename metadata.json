@@ -1,0 +1,8 @@
+{
+  "name": "Voyage Travel",
+  "description": "A modern, animated luxury expedition platform with curated world journeys, real-time booking management, and bespoke trip customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

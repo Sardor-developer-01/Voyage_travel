@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="voyage-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e17" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="voyage-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="50%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+    <linearGradient id="voyage-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#voyage-bg)" />
+  <circle cx="256" cy="256" r="180" stroke="url(#voyage-gold)" stroke-width="4" stroke-opacity="0.3" stroke-dasharray="8 8" />
+  <!-- Compass Rose / Voyage Geometric Logo -->
+  <polygon points="256,76 276,236 436,256 276,276 256,436 236,276 76,256 236,236" fill="url(#voyage-gold)" />
+  <polygon points="256,76 256,256 276,236" fill="#fbbf24" opacity="0.9" />
+  <polygon points="436,256 256,256 276,276" fill="#f59e0b" opacity="0.8" />
+  <polygon points="256,436 256,256 236,276" fill="#b45309" opacity="0.9" />
+  <polygon points="76,256 256,256 236,236" fill="#92400e" opacity="0.8" />
+  <circle cx="256" cy="256" r="32" fill="#0f172a" stroke="url(#voyage-gold)" stroke-width="6" />
+  <circle cx="256" cy="256" r="12" fill="url(#voyage-cyan)" />
+</svg>
